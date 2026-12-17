@@ -1,0 +1,74 @@
+Write a short weekly watchlist alert for loan officers using only the aggregate tables below. Identify the state with the highest amount at risk and report its dollar amount. Report how many watchlist loans are 31–120 days late and their total funded amount. Recommend one follow-up action for the late loans. The three tables describe the same loans grouped in different ways. Use the status table for any overall total so each loan is counted once.
+
+Watchlist by loan status
+                    amount_at_risk  loan_count
+loan_status                                   
+Current                 32138350.0        1473
+In Grace Period          1035600.0          45
+Late (16-30 days)         319075.0          16
+Late (31-120 days)      52846975.0        3174
+
+Watchlist by state
+       amount_at_risk  loan_count
+state                            
+AK           362750.0          13
+AL          1143925.0          67
+AR           887125.0          51
+AZ          1957225.0         109
+CA         11524525.0         627
+CO          1708275.0          86
+CT          1246000.0          65
+DC           105000.0           4
+DE           110600.0           6
+FL          6673900.0         383
+GA          2787300.0         140
+HI           527675.0          25
+ID           186900.0          14
+IL          3098350.0         166
+IN          1674400.0          91
+KS           800550.0          43
+KY           676925.0          38
+LA          1144475.0          58
+MA          1912875.0         111
+MD          1976025.0         105
+ME           247900.0          13
+MI          1993950.0         115
+MN          1472475.0          79
+MO          1350625.0          78
+MS           577625.0          33
+MT           287800.0          12
+NC          2572150.0         154
+ND           270125.0          14
+NE           349900.0          19
+NH           169500.0          11
+NJ          3174500.0         161
+NM           541000.0          26
+NV          1489775.0          80
+NY          7611875.0         436
+OH          2619225.0         133
+OK          1017275.0          54
+OR          1059525.0          50
+PA          2529525.0         148
+RI           369775.0          22
+SC          1116125.0          60
+SD           282350.0          16
+TN          1376400.0          77
+TX          7363000.0         393
+UT           404850.0          21
+VA          2329200.0         117
+VT            96225.0           7
+WA          1569875.0          88
+WI          1167200.0          66
+WV           227000.0          13
+WY           198450.0          10
+
+Watchlist by grade
+       amount_at_risk  loan_count
+grade                            
+A           2714525.0         175
+B           9833850.0         651
+C          16778000.0        1033
+D          13810000.0         799
+E          29018325.0        1407
+F          10429100.0         473
+G           3756200.0         170

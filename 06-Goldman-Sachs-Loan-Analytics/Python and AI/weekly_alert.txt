@@ -1,0 +1,23 @@
+WEEKLY WATCHLIST ALERT — LOAN PORTFOLIO DELINQUENCY & EXPOSURE
+
+Portfolio Overview
+Across the watchlist (calculated from the loan status breakdown to count each loan once), there are 4,708 loans representing $86,340,000 in total amount at risk:
+
+Current: 1,473 loans ($32,138,350)
+
+In Grace Period: 45 loans ($1,035,600)
+
+Late (16–30 days): 16 loans ($319,075)
+
+Late (31–120 days): 3,174 loans ($52,846,975)
+
+Key Risk Highlights
+
+31–120 Days Late Concentration: 3,174 watchlist loans are currently 31–120 days late, accounting for $52,846,975 in total funded amount at risk (67.4% of all watchlist loans and 61.2% of total dollar exposure).
+
+Highest-Exposure State: California (CA) carries the highest amount at risk at $11,524,525 across 627 loans, followed by New York ($7,611,875; 436 loans), Texas ($7,363,000; 393 loans), and Florida ($6,673,900; 383 loans).
+
+Grade Concentration: By credit grade, Grade E holds the largest exposure at $29,018,325 across 1,407 loans, followed by Grade C ($16,778,000; 1,033 loans) and Grade D ($13,810,000; 799 loans).
+
+Recommended Follow-Up Action
+Prioritize immediate borrower outreach and repayment-plan reviews for the 3,174 loans in the 31–120 days late bucket—focusing first on high-exposure states led by California and lower-grade accounts (such as Grade E)—to cure delinquencies before those loans progress past 120 days.
