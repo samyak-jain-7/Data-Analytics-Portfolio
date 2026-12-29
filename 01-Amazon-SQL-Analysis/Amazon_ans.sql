@@ -1,23 +1,37 @@
--- SELECT
---     (SELECT COUNT(*)
---      FROM orders) AS Total_Orders,
---     (SELECT COUNT(*)
---      FROM order_items) AS Total_Order_Items,
---     (SELECT COUNT(DISTINCT customer_unique_id)
---      FROM customers) AS Unique_Customers,
---     (SELECT COUNT(*)
---      FROM sellers) AS Total_Sellers,
---     (SELECT ROUND(SUM(payment_value), 2)
---      FROM order_payments) AS Total_Payments,
---     ROUND(
---         (SELECT SUM(payment_value) FROM order_payments) /
---         (SELECT COUNT(*) FROM orders), 2
---     ) AS Avg_Order_Value,/
---     ROUND(
---         (SELECT COUNT(*) FROM order_items) /
---         (SELECT COUNT(*) FROM orders), 2
---     ) AS Avg_Basket_Size;
--- DESCRIBE customers;
+-- =====================================================
+-- Brazilian E-Commerce Sales & Delivery Analysis
+-- Author: Samyak Jain
+-- Database: MySQL 8.0+
+-- =====================================================
+
+-- PROJECT OVERVIEW AND KEY PERFORMANCE INDICATORS
+
+SELECT
+    (SELECT COUNT(*)
+     FROM orders) AS Total_Orders,
+
+    (SELECT COUNT(*)
+     FROM order_items) AS Total_Order_Items,
+
+    (SELECT COUNT(DISTINCT customer_unique_id)
+     FROM customers) AS Unique_Customers,
+
+    (SELECT COUNT(*)
+     FROM sellers) AS Total_Sellers,
+
+    (SELECT ROUND(SUM(payment_value), 2)
+     FROM order_payments) AS Total_Payments,
+
+    ROUND(
+        (SELECT SUM(payment_value) FROM order_payments) /
+        (SELECT COUNT(*) FROM orders), 2
+    ) AS Avg_Order_Value,
+
+    ROUND(
+        (SELECT COUNT(*) FROM order_items) /
+        (SELECT COUNT(*) FROM orders), 2
+    ) AS Avg_Basket_Size;
+
 # Q1. Find the total number of orders fulfilled by each seller state.
 
 -- SELECT S.seller_state, COUNT(DISTINCT OT.order_id) AS Total_Orders
